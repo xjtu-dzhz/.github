@@ -4,10 +4,10 @@
 
 # 岱宗盒子
 
-**西安交通大学学生自己做的校园工具箱**
+**西安交通大学开源校园应用平台**
 
-课表、成绩、考勤、图书馆、校园卡、思源学堂，装进一个原生 App。<br/>
-账号与数据只在你的设备和学校系统之间流动，不经过任何自建中转服务器。
+岱宗盒子由西安交通大学在校学生开发并维护，整合课表、成绩、考勤、图书馆、校园卡、思源学堂等校内服务，<br/>
+提供 Android、Windows 与 Linux 客户端。
 
 <a href="https://github.com/xjtu-dzhz/dzhz/releases/latest"><img src="https://img.shields.io/github/v/release/xjtu-dzhz/dzhz?label=%E6%9C%80%E6%96%B0%E7%89%88&color=d4453b&style=flat-square" alt="最新版" /></a>
 <a href="https://github.com/xjtu-dzhz/dzhz/stargazers"><img src="https://img.shields.io/github/stars/xjtu-dzhz/dzhz?label=Stars&color=f2b632&style=flat-square" alt="Stars" /></a>
@@ -25,7 +25,17 @@
 
 <br/>
 
-## 能做什么
+## 项目原则
+
+**原生实现**　客户端基于 Kotlin Multiplatform 构建，不依赖网页封装。
+
+**数据直连**　登录凭据与教务数据由客户端直接与学校系统交互，不经项目服务器中转。
+
+**代码开源**　项目以 GPL-3.0 协议发布，源代码完全公开。
+
+**开放扩展**　平台提供插件接口，校内组织与个人均可接入自有服务。
+
+## 主要功能
 
 <table>
 <tr>
@@ -62,20 +72,18 @@ Android 为主，另有 Windows / Linux 桌面端；界面基于 MIUIX，适配�
 
 ## 插件
 
-岱宗盒子支持插件：社团、组织和同学可以把自己的小服务做成插件，用户按需安装，不必等主仓库收录。
+校内组织与个人可将自有服务开发为插件，独立发布、独立维护，用户按需安装。
 
-| | 适合 | 模板 |
+| | 适用场景 | 模板 |
 |---|---|---|
-| **原生插件** | 想用宿主的原生组件做界面 | [Hz6826/dzhz-plugin-template](https://github.com/Hz6826/dzhz-plugin-template) |
-| **网页插件** | 已经有网页，声明一下就能接入 | [Hz6826/dzhz-plugin-web-template](https://github.com/Hz6826/dzhz-plugin-web-template) |
+| **原生插件** | 使用宿主原生组件构建界面 | [Hz6826/dzhz-plugin-template](https://github.com/Hz6826/dzhz-plugin-template) |
+| **网页插件** | 已有网页服务，通过声明接入 | [Hz6826/dzhz-plugin-web-template](https://github.com/Hz6826/dzhz-plugin-web-template) |
 
-在线插件市场正在 [dzhz.top](https://dzhz.top) 上搭建。
+在线插件市场将于 [dzhz.top](https://dzhz.top) 上线。
 
-## 参与进来
+## 参与贡献
 
-- **用着有问题、有想法**：去 [Discussions](https://github.com/xjtu-dzhz/dzhz/discussions)，或者在 App 里打开「社区」，两边是同一个地方；不想登录也可以在 App 里直接提交反馈。
-- **想写代码**：欢迎 PR，动手前先看一眼 [CONTRIBUTING.md](https://github.com/xjtu-dzhz/dzhz/blob/main/CONTRIBUTING.md)。
-- **想做插件**：从上面的模板开始，做好了来社区说一声。
+问题反馈与讨论请至 [Discussions](https://github.com/xjtu-dzhz/dzhz/discussions) 或应用内「社区」；代码贡献请参阅 [CONTRIBUTING.md](https://github.com/xjtu-dzhz/dzhz/blob/main/CONTRIBUTING.md)。
 
 ## 贡献者
 
@@ -87,7 +95,7 @@ Android 为主，另有 Windows / Linux 桌面端；界面基于 MIUIX，适配�
 
 <div align="center">
 <sub>
-学生个人作品，非西安交通大学官方产品，与学校无隶属关系。<br/>
+本项目为学生自发的开源项目，非西安交通大学官方产品，与学校无隶属关系。<br/>
 图标形象为「交小西」，版权归<a href="https://space.bilibili.com/3494379805215567">交小西制作组</a>所有，经授权使用。
 </sub>
 </div>

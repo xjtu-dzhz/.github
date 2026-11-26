@@ -76,10 +76,10 @@ Android 为主，另有 Windows / Linux 桌面端；界面基于 MIUIX，适配�
 
 | | 适用场景 | 模板 |
 |---|---|---|
-| **原生插件** | 使用宿主原生组件构建界面 | [Hz6826/dzhz-plugin-template](https://github.com/Hz6826/dzhz-plugin-template) |
-| **网页插件** | 已有网页服务，通过声明接入 | [Hz6826/dzhz-plugin-web-template](https://github.com/Hz6826/dzhz-plugin-web-template) |
+| **原生插件** | 使用宿主原生组件构建界面，可为小岱提供本地工具 | [xjtu-dzhz/dzhz-plugin-template](https://github.com/xjtu-dzhz/dzhz-plugin-template) |
+| **网页插件** | 已有网页服务，通过声明接入 | [xjtu-dzhz/dzhz-plugin-web-template](https://github.com/xjtu-dzhz/dzhz-plugin-web-template) |
 
-在线插件市场将于 [dzhz.top](https://dzhz.top) 上线。
+开发说明见[插件文档](https://github.com/xjtu-dzhz/dzhz/blob/dev/docs/plugins.md)。可用插件可以在 Android 客户端的「插件 → 在线市场」中查看。
 
 ## 参与贡献
 

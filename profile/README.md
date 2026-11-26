@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/xjtu-dzhz/xjtu-toolbox-android/main/web/src/wasmJsMain/resources/icons/icon-512.png" width="112" alt="岱宗盒子" />
+<img src="https://raw.githubusercontent.com/xjtu-dzhz/dzhz/main/web/src/wasmJsMain/resources/icons/icon-512.png" width="112" alt="岱宗盒子" />
 
 # 岱宗盒子
 
@@ -9,15 +9,15 @@
 课表、成绩、考勤、图书馆、校园卡、思源学堂，装进一个原生 App。<br/>
 账号与数据只在你的设备和学校系统之间流动，不经过任何自建中转服务器。
 
-<a href="https://github.com/xjtu-dzhz/xjtu-toolbox-android/releases/latest"><img src="https://img.shields.io/github/v/release/xjtu-dzhz/xjtu-toolbox-android?label=%E6%9C%80%E6%96%B0%E7%89%88&color=d4453b&style=flat-square" alt="最新版" /></a>
-<a href="https://github.com/xjtu-dzhz/xjtu-toolbox-android/stargazers"><img src="https://img.shields.io/github/stars/xjtu-dzhz/xjtu-toolbox-android?label=Stars&color=f2b632&style=flat-square" alt="Stars" /></a>
+<a href="https://github.com/xjtu-dzhz/dzhz/releases/latest"><img src="https://img.shields.io/github/v/release/xjtu-dzhz/dzhz?label=%E6%9C%80%E6%96%B0%E7%89%88&color=d4453b&style=flat-square" alt="最新版" /></a>
+<a href="https://github.com/xjtu-dzhz/dzhz/stargazers"><img src="https://img.shields.io/github/stars/xjtu-dzhz/dzhz?label=Stars&color=f2b632&style=flat-square" alt="Stars" /></a>
 <img src="https://img.shields.io/badge/Android-12%2B-3ddc84?logo=android&logoColor=white&style=flat-square" alt="Android 12+" />
 <img src="https://img.shields.io/badge/Kotlin-Multiplatform-7f52ff?logo=kotlin&logoColor=white&style=flat-square" alt="Kotlin Multiplatform" />
-<a href="https://github.com/xjtu-dzhz/xjtu-toolbox-android/blob/main/LICENSE"><img src="https://img.shields.io/github/license/xjtu-dzhz/xjtu-toolbox-android?label=License&color=4a6fa5&style=flat-square" alt="License" /></a>
+<a href="https://github.com/xjtu-dzhz/dzhz/blob/main/LICENSE"><img src="https://img.shields.io/github/license/xjtu-dzhz/dzhz?label=License&color=4a6fa5&style=flat-square" alt="License" /></a>
 
 <a href="https://dzhz.zyxf.top/xjtu-toolbox/apk/latest/app-release.apk"><b>下载安卓版（国内直链）</b></a>
 &nbsp;·&nbsp;
-<a href="https://github.com/xjtu-dzhz/xjtu-toolbox-android/releases/latest">GitHub Releases</a>
+<a href="https://github.com/xjtu-dzhz/dzhz/releases/latest">GitHub Releases</a>
 &nbsp;·&nbsp;
 <a href="https://dzhz.top">官网 dzhz.top</a>
 
@@ -73,14 +73,14 @@ Android 为主，另有 Windows / Linux 桌面端；界面基于 MIUIX，适配�
 
 ## 参与进来
 
-- **用着有问题、有想法**：去 [Discussions](https://github.com/xjtu-dzhz/xjtu-toolbox-android/discussions)，或者在 App 里打开「社区」，两边是同一个地方；不想登录也可以在 App 里直接提交反馈。
-- **想写代码**：欢迎 PR，动手前先看一眼 [CONTRIBUTING.md](https://github.com/xjtu-dzhz/xjtu-toolbox-android/blob/main/CONTRIBUTING.md)。
+- **用着有问题、有想法**：去 [Discussions](https://github.com/xjtu-dzhz/dzhz/discussions)，或者在 App 里打开「社区」，两边是同一个地方；不想登录也可以在 App 里直接提交反馈。
+- **想写代码**：欢迎 PR，动手前先看一眼 [CONTRIBUTING.md](https://github.com/xjtu-dzhz/dzhz/blob/main/CONTRIBUTING.md)。
 - **想做插件**：从上面的模板开始，做好了来社区说一声。
 
 ## 贡献者
 
-<a href="https://github.com/xjtu-dzhz/xjtu-toolbox-android/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=xjtu-dzhz/xjtu-toolbox-android" alt="贡献者" />
+<a href="https://github.com/xjtu-dzhz/dzhz/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=xjtu-dzhz/dzhz" alt="贡献者" />
 </a>
 
 <br/><br/>

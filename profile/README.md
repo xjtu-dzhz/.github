@@ -32,9 +32,11 @@
   </p>
 
   <p>
-    <a href="https://dzhz.zyxf.top/xjtu-toolbox/apk/latest/app-release.apk"><strong>下载安卓版（国内直链）</strong></a>
+    <a href="https://dl.dzhz.top/apk/latest/app-release.apk"><strong>下载安卓版（Android 12+）</strong></a>
     &nbsp;·&nbsp;
-    <a href="https://github.com/xjtu-dzhz/dzhz/releases/latest">GitHub Releases</a>
+    <a href="https://github.com/xjtu-dzhz/dzhz/releases/latest">GitHub Releases（Android / Windows / Linux）</a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/xjtu-dzhz/dzhz/blob/dev/docs/api-contract.md#运行">Web/WASM 自建指南</a>
     &nbsp;·&nbsp;
     <a href="https://dzhz.top">官网 dzhz.top</a>
   </p>
@@ -66,7 +68,7 @@
 | 原则 | 说明 |
 |:---|:---|
 | **原生实现** | 客户端基于 Kotlin Multiplatform 构建，不依赖网页封装。 |
-| **数据直连** | 校园服务请求由用户设备直接访问学校系统，不经项目自建业务中转服务器。 |
+| **数据直连** | Android 和桌面客户端由用户设备直接向学校系统发起校园服务请求。 |
 | **代码开源** | 主项目以 GPL-3.0 协议发布，源代码公开。 |
 | **开放扩展** | 提供插件接口，校内组织与个人均可接入、独立发布和维护自有服务。 |
 
@@ -79,11 +81,13 @@
 | 📚 **学习资源** | 思源学堂作业、课件与直播回放；空闲教室、全校课程检索、仲英学辅资料，以及教务与学院通知聚合。 |
 | 🤖 **小岱与社区** | 内置校园 AI 助手「小岱」，可用自然语言查询校园信息；基于 GitHub Discussions 的原生论坛，可直接在 App 内发帖讨论。 |
 
-Android 为主，另有 Windows / Linux 桌面端；界面基于 MIUIX，适配平板、折叠屏与深色模式。Web/WASM 版本目前没有公共部署，需要自行运行。
+Android 客户端界面基于 MIUIX，适配平板、折叠屏与深色模式。Windows 在 Releases 下载 `.exe`，Linux 下载 `.deb` 或 `linux-x64.tar.gz`。Web/WASM 目前需自行运行。
+
+使用小岱查询校园信息时，相关校园数据会随请求发送到你配置的模型服务。
 
 ## 🧩 插件生态
 
-校内组织与个人可以将自有服务开发为插件，独立发布、独立维护，用户按需安装。可用插件可在 Android 客户端的「插件 → 在线市场」中查看。
+校内组织与个人可以将自有服务开发为插件，独立发布、独立维护。可以在[网页版插件市场](https://dzhz.top/plugins)浏览全部插件，也可以在 Android 客户端的「插件 → 在线市场」查看和安装。
 
 <table width="100%">
   <tr>
@@ -131,30 +135,12 @@ Android 为主，另有 Windows / Linux 桌面端；界面基于 MIUIX，适配�
   </tr>
 </table>
 
-## 💬 社区状态
+## 💬 社区
 
-<div align="center">
-  <a href="https://github.com/xjtu-dzhz/dzhz/discussions">
-    <picture>
-      <!-- generated/discussion.svg 使用 prefers-color-scheme 内部样式，以单个文件适配明暗主题。 -->
-      <source
-        media="(prefers-color-scheme: dark)"
-        srcset="https://raw.githubusercontent.com/xjtu-dzhz/.github/main/generated/discussion.svg"
-      />
-      <img
-        src="https://raw.githubusercontent.com/xjtu-dzhz/.github/main/generated/discussion.svg"
-        alt="岱宗盒子组织 Discussion 社区状态统计"
-        width="100%"
-      />
-    </picture>
-  </a>
-</div>
-
-<sub>此处预留社区状态统计卡片；接入定时生成工作流后，将每日更新组织内岱宗盒子相关项目的 Discussions 状态。</sub>
+在 [GitHub Discussions](https://github.com/xjtu-dzhz/dzhz/discussions) 查看公告、提建议或参与讨论，也可以从 App 内的「社区」进入。
 
 ## 🤝 参与贡献
 
-- 💬 问题反馈与交流：前往 [Discussions](https://github.com/xjtu-dzhz/dzhz/discussions) 或使用 App 内「社区」功能。
 - 🐛 Bug 反馈：请在 [Issues](https://github.com/xjtu-dzhz/dzhz/issues) 中说明应用版本、设备系统、涉及模块与复现步骤；请勿粘贴账号、密码、Cookie 或 API Key。
 - 🧑‍💻 代码贡献：欢迎提交 Pull Request，参与开发前请阅读 [贡献指南](https://github.com/xjtu-dzhz/dzhz/blob/main/CONTRIBUTING.md)。
 - 🌱 加入维护：欢迎通过[加入我们](https://github.com/xjtu-dzhz/dzhz/discussions/new?category=join-us)了解参与方式。

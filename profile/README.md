@@ -8,6 +8,8 @@
 
   <p><strong>西安交通大学开源校园应用平台</strong></p>
 
+  <p><strong>爱发电：<a href="https://ifdian.net/a/dzhz-ui">https://ifdian.net/a/dzhz-ui</a></strong></p>
+
   <p>
     面向西安交通大学学生的校园工具箱，聚合课表、成绩、考勤、图书馆、校园卡、思源学堂等校内服务。
     <br />

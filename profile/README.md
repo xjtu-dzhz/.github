@@ -96,7 +96,6 @@ Android 客户端界面基于 MIUIX，适配平板、折叠屏与深色模式。
     <td width="40%" valign="top">
       <h3>🌟 精选插件</h3>
       <ul>
-        <li>🧩 <a href="https://github.com/xjtu-dzhz/dzhz-plugin-pkxdt">彭康资料库</a></li>
         <li>🧮 <a href="https://github.com/xjtu-dzhz/dzhz-plugin-calculator">计算器</a></li>
       </ul>
     </td>
